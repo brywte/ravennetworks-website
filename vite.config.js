@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 
 export default defineConfig({
-  // GitHub Pages project URL (brywte.github.io/ravennetworks-website). Custom domain? Set to '/'.
-  base: '/ravennetworks-website/',
+  // Served at the root of ravennetworks.net (GitHub Pages custom domain).
+  base: '/',
   plugins: [react(), tailwindcss()],
 })
