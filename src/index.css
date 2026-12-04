@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans", Verdana, Tahoma, sans-serif;
+  --color-page: #151515;
+  --color-box: #262626;
+  --color-bar: #303030;
+  --color-tile: #2c2c2c;
+  --color-line: #363636;
+  --color-ink: #d4d4d4;
+  --color-dim: #8c8c8c;
+  --color-raven: #f2295b;
+  --color-raven-hi: #ff4d78;
+}
+
+@layer base {
+  body {
+    background: var(--color-page);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  a {
+    color: var(--color-raven-hi);
+  }
+  a:hover {
+    color: #fff;
+  }
+}
